@@ -6,10 +6,6 @@
     <td width="40%" valign="top">
       <div align="center">
         <h3>FullStack Student</h3>
-        <p>
-          <b>Looking for a 24-month apprenticeship</b><br>
-          <i>(From May 2026)</i>
-        </p>
       </div>
       <hr>
       <div align="center">
